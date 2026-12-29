@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Deepak 👋
 
-<!--
-**deepakchouksey-01/deepakchouksey-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer from Nagpur, building AI-powered web applications.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
+- **[CodePilot AI](https://github.com/deepakchouksey-01/CodePilot-AI)**: AI code review for GitHub Pull Requests
+- **[NEXUS-OBSERVE](https://github.com/deepakchouksey-01/NEXUS-OBSERVE)**: observability and infrastructure monitoring platform
+- **[EdgeCareer](https://github.com/deepakchouksey-01/EdgeCareer)**: AI-powered career coach
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS
+**Backend:** Node.js, Fastify, REST APIs
+**Database:** PostgreSQL, MongoDB, MySQL, Redis, Prisma
+**Tools:** Git, Docker, GitHub Actions
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/deepak-chouksey-8465543a0/)· deepakchouksey222@gmail.com
